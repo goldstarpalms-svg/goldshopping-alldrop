@@ -1,0 +1,1 @@
+# goldshopping-alldrop
